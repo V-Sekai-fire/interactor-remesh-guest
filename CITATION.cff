@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "interactor-remesh-guest"
+abstract: "A remesher, simplifier and level-of-detail builder for avatar meshes that runs as a sandbox guest and works on flat arrays."
+type: software
+authors:
+  - family-names: "Lee"
+    given-names: "K. S. Ernest (iFire)"
+license: MIT
+repository-code: "https://github.com/V-Sekai-fire/interactor-remesh-guest"
