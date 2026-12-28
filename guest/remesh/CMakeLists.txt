@@ -3,7 +3,7 @@
 # the stage guests from sibling checkouts; then its add_stage_elf takes over.
 cmake_minimum_required(VERSION 3.16)
 project(remesh_guest C CXX)
-set(SANDBOX_API "" CACHE PATH "godot-sandbox guest API checkout (contract-guest-runtime's sandbox-api)")
+set(SANDBOX_API "" CACHE PATH "godot-sandbox guest API checkout (contract-runtime-guest's sandbox-api)")
 set(MESHOPTIMIZER_DIR "" CACHE PATH "meshoptimizer checkout at the manifest pin 9e1f07b1")
 set(DOWNLOAD_RUNTIME_API OFF CACHE BOOL "" FORCE)
 set(SANDBOX_RISCV_EXT_V OFF CACHE BOOL "" FORCE)
