@@ -8,6 +8,12 @@ A remesher, simplifier and level-of-detail builder for avatar meshes that runs a
 
 ## Build and run
 
+```sh
+tools/build.sh --precision double --out build
+```
+
+This writes one ELF for the precision, single or double, with a list of the commits it was built against and the licences of what is linked into it. It finds `contract-runtime-guest` and `repository-riscv64-sysroot` through `GUEST_RUNTIME_ROOT` and `RISCV64_SYSROOT`, or under `WEFT_ROOT`, the goal manifest's workspace. `MESHOPTIMIZER_DIR` names a meshoptimizer checkout at the commit in `guest/remesh/CITATION.cff`.
+
 The build script compiles the guest with the riscv64 toolchain and, given the sandbox host's probe, runs each gate clean and against its planted defect. Its header names the paths it reads from the environment.
 
 ```sh
@@ -16,7 +22,7 @@ pixi exec -s clangxx -s lld -s cmake -s ninja -- tests/remesh/build.sh
 
 ## Status
 
-The `guest` workflow builds `remesh.elf`.
+The `guest` workflow builds both precisions and releases them from `main`. The gates are run by hand and need a sandbox host.
 
 ## Licence
 
